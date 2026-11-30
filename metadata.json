@@ -1,0 +1,10 @@
+{
+  "name": "Remix VOX AI",
+  "description": "Futuristic AI voice recognition and emotional intelligence dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
